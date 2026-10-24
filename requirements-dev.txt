@@ -1,0 +1,6 @@
+# Dependencias so de teste (testes de integracao S3 e WebDAV). Nao vao para o .exe.
+# moto: S3 em processo. wsgidav + cheroot: servidor WebDAV de verdade.
+-r requirements.txt
+moto[s3]==5.2.2
+wsgidav==4.3.5
+cheroot==11.1.2
